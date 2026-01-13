@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<title>Freshstream Aquacare RO Service</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f9ff;
+  line-height:1.6;
+}
+header{
+  background:#0077cc;
+  color:white;
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+}
+nav a{
+  color:white;
+  margin:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+section{
+  padding:40px;
+  background:white;
+  margin:15px;
+  border-radius:8px;
+}
+h1,h2{
+  color:#0077cc;
+}
+.btn{
+  background:#25d366;
+  color:white;
+  padding:12px 20px;
+  border-radius:5px;
+  text-decoration:none;
+  display:inline-block;
+  margin:5px;
+}
+footer{
+  background:#0077cc;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+input,select,button{
+  padding:10px;
+  width:100%;
+  max-width:400px;
+  margin:5px 0;
+}
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Freshstream Aquacare RO Service</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#installation">Installation</a>
+<a href="#repair">Repair</a>
+<a href="#amc">AMC</a>
+<a href="#brands">Brands</a>
+<a href="#areas">Areas</a>
+<a href="#contact">Contact</a>
+<a href="#book">Book</a>
+</nav>
+</header>
+
+<section id="home">
+<h1>Pure Water. Trusted RO Service.</h1>
+<p>
+Freshstream Aquacare RO Service வழங்கும்  
+தரமான RO Water Purifier Service – வீடு & அலுவலகத்திற்கு.
+</p>
+<p><b>Service Areas:</b> Chennai, Kumbakonam, Thanjavur</p>
+<a class="btn" href="tel:8056578755">📞 Call Now</a>
+<a class="btn" href="https://wa.me/918056578755">💬 WhatsApp</a>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+Freshstream Aquacare என்பது ஒரு நம்பகமான RO Water Purifier Service நிறுவனம்.  
+RO Installation, Repair, Maintenance மற்றும் AMC சேவைகள் வழங்குகிறோம்.  
+எங்கள் நோக்கம் – ஒவ்வொரு வீட்டுக்கும் பாதுகாப்பான குடிநீர்.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<ul>
+<li>RO Installation</li>
+<li>RO Repair & Service</li>
+<li>Filter & Membrane Replacement</li>
+<li>AMC (Annual Maintenance Contract)</li>
+<li>All Brand RO Service</li>
+</ul>
+</section>
+
+<section id="installation">
+<h2>RO Installation</h2>
+<p>
+புதிய RO Water Purifier installation  
+வீடு & அலுவலகத்திற்கு குறைந்த கட்டணத்தில் செய்யப்படும்.
+</p>
+</section>
+
+<section id="repair">
+<h2>RO Repair Service</h2>
+<p>
+RO இயங்கவில்லை?  
+Water taste problem?  
+Motor, Pump, Filter, Membrane அனைத்து பிரச்சனைகளுக்கும் தீர்வு.
+</p>
+</section>
+
+<section id="amc">
+<h2>AMC Plans</h2>
+<ul>
+<li>Basic AMC – ₹999 / year</li>
+<li>Standard AMC – ₹1499 / year</li>
+<li>Premium AMC – ₹1999 / year</li>
+</ul>
+</section>
+
+<section id="brands">
+<h2>Brands We Service</h2>
+<ul>
+<li>Kent</li>
+<li>Aquaguard</li>
+<li>Pureit</li>
+<li>Livpure</li>
+<li>Blue Star</li>
+<li>All Local RO Brands</li>
+</ul>
+</section>
+
+<section id="areas">
+<h2>Service Areas</h2>
+<ul>
+<li>Chennai</li>
+<li>Kumbakonam</li>
+<li>Thanjavur</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📞 Mobile: <b>8056578755</b></p>
+<p>📍 Service Locations: Chennai, Kumbakonam, Thanjavur</p>
+</section>
+
+<section id="book">
+<h2>Book RO Service</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Mobile Number" required>
+<select>
+<option>Select Service</option>
+<option>RO Installation</option>
+<option>RO Repair</option>
+<option>AMC</option>
+</select>
+<button class="btn">Submit</button>
+</form>
+</section>
+
+<footer>
+© 2026 Freshstream Aquacare RO Service. All Rights Reserved.
+</footer>
+
+<div class="whatsapp">
+<a href="https://wa.me/918056578755">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="50">
+</a>
+</div>
+
+</body>
+</html>
